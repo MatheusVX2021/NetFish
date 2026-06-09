@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- NetFish Dark Palette -->
+    <color name="primary">#00CFA4</color>
+    <color name="primary_variant">#00B894</color>
+    <color name="secondary">#20C997</color>
+    <color name="background">#0B1214</color>
+    <color name="surface">#121A1D</color>
+    <color name="text_primary">#F5FFFC</color>
+    <color name="text_secondary">#B4C6C1</color>
+
+    <!-- UI Helpers -->
+    <color name="error">#FFB4AB</color>
+    <color name="card_bg_info">#1B2E2A</color>
+</resources>
